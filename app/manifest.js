@@ -1,9 +1,9 @@
 export default function manifest() {
   return {
-    name: "Ananthu K S | Software Engineer",
+    name: "Ananthu K S | Full Stack AI Solutions Engineer",
     short_name: "Ananthu K S",
     description:
-      "Software Engineer with nearly 3 years of experience across 25+ projects. Building with JavaScript, React, and Node.js — integrating AI into applications and working with AI agents.",
+      "Full Stack AI Solutions Engineer and founder of Enovix Tech. Designing end-to-end digital products, intelligent automation, and scalable software systems for modern businesses.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

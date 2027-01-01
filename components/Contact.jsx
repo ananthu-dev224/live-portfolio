@@ -44,9 +44,9 @@ const Contact = () => {
       className="w-full px-[12%] py-20 scroll-mt-20 bg-footer bg-no-repeat bg-center bg-[length:90%_auto]"
     >
       <SectionHeading
-        label="Connect with me"
-        title="Get in touch"
-        description="I'd love to hear from you! If you have any questions, comments or feedback, please use the form below."
+        label="Work Together"
+        title="Start a Conversation"
+        description="Available for AI solutions consulting, custom product development, and strategic technical partnerships. Share a brief about your project or inquiry below."
         className="mb-12"
       />
 
@@ -57,21 +57,21 @@ const Contact = () => {
               type="text"
               name="name"
               className="flex-1 p-3.5 outline-none border border-gray-200 rounded-xl bg-white input-focus"
-              placeholder="Enter your name"
+              placeholder="Your name"
               required
             />
             <input
               type="email"
               name="email"
               className="flex-1 p-3.5 outline-none border border-gray-200 rounded-xl bg-white input-focus"
-              placeholder="Enter your email"
+              placeholder="Your email"
               required
             />
           </div>
           <textarea
             rows="6"
             name="message"
-            placeholder="Enter your message"
+            placeholder="Tell me about your project or inquiry"
             required
             className="w-full p-4 outline-none border border-gray-200 rounded-xl bg-white mb-6 input-focus resize-none"
           />
@@ -92,7 +92,7 @@ const Contact = () => {
               </span>
             ) : (
               <>
-                Submit
+                Send Message
                 <Image
                   src={assets.right_arrow_white}
                   alt=""

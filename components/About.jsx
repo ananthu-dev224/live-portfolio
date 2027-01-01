@@ -9,16 +9,10 @@ import {
   SectionHeading,
 } from "@/components/AnimatedSection";
 
-const stats = [
-  { value: "3+", label: "Years Experience" },
-  { value: "25+", label: "Projects Delivered" },
-  { value: "AI-Native", label: "Direction" },
-];
-
 function AboutBio() {
   return (
     <p className="font-ovo text-gray-700 leading-relaxed max-w-3xl">
-      Software Engineer with nearly 3 years of experience building scalable web applications and software products. Skilled in JavaScript, React, and Node.js, with a focus on AI integration, AI agents, and production-ready solutions. Currently exploring and building AI-powered products.
+      I am a Full Stack AI Solutions Engineer and founder of Enovix Tech, partnering with businesses to design, build, and scale modern software systems. My work bridges product strategy, full-stack architecture, and applied AI — delivering production-ready solutions and intelligent automation that drive measurable operational impact.
     </p>
   );
 }
@@ -71,24 +65,6 @@ const About = () => {
         className="mb-12"
       />
 
-      <FadeIn>
-        <div className="grid grid-cols-3 gap-4 sm:gap-6 mb-12 max-w-2xl 2xl:max-w-3xl mx-auto">
-          {stats.map(({ value, label }) => (
-            <div
-              key={label}
-              className="text-center py-5 px-3 rounded-2xl bg-purple-50/60 border border-purple-100"
-            >
-              <p className="text-2xl sm:text-3xl 2xl:text-4xl font-ovo font-semibold text-gray-900">
-                {value}
-              </p>
-              <p className="text-xs sm:text-sm text-gray-500 mt-1 font-ovo">
-                {label}
-              </p>
-            </div>
-          ))}
-        </div>
-      </FadeIn>
-
       <div className="rounded-3xl border border-gray-200 bg-white overflow-hidden shadow-sm">
         <div className="px-6 sm:px-8 lg:px-10 2xl:px-12 py-6 sm:py-8 lg:py-10">
           <FadeIn>
@@ -110,7 +86,7 @@ const About = () => {
               Currently
             </p>
             <p className="font-ovo text-sm sm:text-base text-gray-600">
-              Founder,{" "}
+              Founder &amp; Solutions Lead at{" "}
               <a
                 href="https://enovixtech.in"
                 target="_blank"
@@ -119,7 +95,7 @@ const About = () => {
               >
                 Enovix Tech
               </a>
-              {" "}— leading a freelance software team, delivering client projects end-to-end.
+              {" "}— partnering with clients to deliver custom software, AI integrations, and scalable digital products from discovery to launch.
             </p>
           </div>
           <a
