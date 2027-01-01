@@ -12,9 +12,9 @@ const ovo = Ovo({
 });
 
 const siteUrl = "https://ananthuks.online";
-const siteTitle = "Ananthu K S | Software Engineer";
+const siteTitle = "Ananthu K S | Full Stack AI Solutions Engineer";
 const siteDescription =
-  "Software Engineer with nearly 3 years of experience across 25+ projects. Building with JavaScript, React, and Node.js — integrating AI into applications and working with AI agents.";
+  "Full Stack AI Solutions Engineer and founder of Enovix Tech. Designing end-to-end digital products, intelligent automation, and scalable software systems for modern businesses.";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -34,18 +34,18 @@ const jsonLd = {
       name: "Ananthu K S",
       url: siteUrl,
       image: `${siteUrl}/og-image.png`,
-      jobTitle: "Software Engineer",
+      jobTitle: "Full Stack AI Solutions Engineer",
       description: siteDescription,
       email: "ananthu9526official@gmail.com",
       telephone: "+919526952719",
       knowsAbout: [
-        "JavaScript",
-        "React",
-        "Node.js",
-        "MERN Stack",
+        "Full Stack AI Solutions",
+        "Solutions Architecture",
         "AI Integration",
         "AI Agents",
-        "Full Stack Development",
+        "Product Engineering",
+        "Technical Leadership",
+        "Software Consulting",
       ],
       address: {
         "@type": "PostalAddress",
@@ -91,17 +91,17 @@ export const metadata = {
   applicationName: "Ananthu K S Portfolio",
   keywords: [
     "Ananthu K S",
-    "Software Engineer",
-    "Full Stack Developer",
-    "MERN Stack",
-    "React Developer",
-    "Node.js Developer",
-    "JavaScript Developer",
+    "Full Stack AI Solutions Engineer",
+    "AI Solutions Engineer",
+    "Enovix Tech",
     "AI Integration",
     "AI Agents",
-    "Web Developer India",
-    "Software Engineer Kerala",
-    "Thrissur Developer",
+    "Solutions Architecture",
+    "Product Engineering",
+    "Software Consultancy",
+    "Technical Leadership",
+    "India",
+    "Kerala",
     "Portfolio",
   ],
   authors: [{ name: "Ananthu K S", url: siteUrl }],
@@ -131,7 +131,7 @@ export const metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Ananthu K S — Software Engineer",
+        alt: "Ananthu K S — Full Stack AI Solutions Engineer",
         type: "image/png",
       },
     ],

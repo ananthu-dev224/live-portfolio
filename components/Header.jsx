@@ -6,12 +6,6 @@ import { motion } from "framer-motion";
 
 const ease = [0.22, 1, 0.36, 1];
 
-const stats = [
-  { value: "3+", label: "Years" },
-  { value: "25+", label: "Projects" },
-  { value: "AI-Native", label: "Direction" },
-];
-
 const Header = () => {
   return (
     <section
@@ -26,7 +20,7 @@ const Header = () => {
             transition={{ duration: 0.4, delay: 0.05, ease }}
             className="text-xs uppercase tracking-[0.18em] text-neutral-400 mb-5"
           >
-            Software Engineer · India
+            Full Stack AI Solutions Engineer · India
           </motion.p>
 
           <motion.h1
@@ -42,10 +36,12 @@ const Header = () => {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: 0.2, ease }}
-            className="text-sm sm:text-[15px] text-neutral-500 leading-relaxed max-w-md mb-8"
+            className="text-sm sm:text-[15px] text-neutral-500 leading-relaxed max-w-lg mb-8"
           >
-            Nearly 3 years · 25+ projects. Building with JavaScript, React &
-            Node.js — integrating AI into products and working with AI agents.
+            Architecting end-to-end digital products and intelligent automation
+            systems for modern businesses. From technical strategy to production
+            delivery, I partner with teams to turn complex requirements into
+            reliable, AI-driven software.
           </motion.p>
 
           <motion.div
@@ -75,20 +71,6 @@ const Header = () => {
             </a>
           </motion.div>
         </div>
-
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.5, delay: 0.4, ease }}
-          className="flex flex-wrap gap-x-10 gap-y-4 mt-14 pt-8 border-t border-neutral-200 max-w-xl"
-        >
-          {stats.map(({ value, label }) => (
-            <div key={label}>
-              <p className="text-base font-medium text-black">{value}</p>
-              <p className="text-xs text-neutral-400 mt-0.5">{label}</p>
-            </div>
-          ))}
-        </motion.div>
       </div>
     </section>
   );

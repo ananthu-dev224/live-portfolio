@@ -8,18 +8,18 @@ import {
 
 const experiences = [
   {
-    role: "Founder & Software Team Lead",
+    role: "Founder & Solutions Lead",
     company: "Enovix Tech",
     duration: "January 2026 – Present",
-    type: "Freelance",
+    type: "Software Consultancy",
     contributions: [
-      "Running a freelance software team, managing end-to-end client engagements from discovery to delivery.",
-      "Handling client meetings, requirement gathering, project scoping, and ongoing communication.",
-      "Leading marketing efforts and business development to acquire and retain clients.",
-      "Overseeing project management — sprint planning, timelines, and team coordination.",
-      "Delivered 5+ software products across web and mobile, covering product engineering and deployment.",
+      "Leading a software engineering team to deliver end-to-end client engagements from technical discovery through launch.",
+      "Owning client partnerships, requirement scoping, architecture decisions, and stakeholder communication.",
+      "Driving business development, positioning, and client acquisition to build lasting commercial relationships.",
+      "Overseeing delivery operations — sprint planning, execution timelines, quality assurance, and team coordination.",
+      "Delivering production web, mobile, and AI-enabled software tailored to real business workflows and growth goals.",
     ],
-    stack: ["Client Management", "Project Management", "Marketing", "Business Development", "Team Leadership", "Product Thinking"],
+    stack: ["Solutions Architecture", "AI Integration", "Client Advisory", "Delivery Leadership", "Business Development", "Product Strategy"],
   },
   {
     role: "Software Engineer",
@@ -27,9 +27,9 @@ const experiences = [
     duration: "January 2026 – September 2026",
     type: "Full-time",
     contributions: [
-      "Developed and maintained scalable service-based web applications using Next.js and the MERN stack.",
-      "Architected dynamic content-driven platforms integrated with Headless CMS solutions.",
-      "Built production-ready features, optimized performance, and maintained high code quality standards.",
+      "Engineered and maintained scalable service-based web applications built for reliability and growth.",
+      "Architected dynamic, content-driven platforms with headless CMS workflows to streamline business operations.",
+      "Delivered production-ready features, optimized performance, and upheld high engineering standards across releases.",
     ],
     stack: ["JavaScript", "React.js", "Next.js", "Node.js", "Express.js", "MongoDB", "SQL", "Sanity CMS"],
   },
@@ -39,9 +39,9 @@ const experiences = [
     duration: "April 2025 – January 2026",
     type: "Full-time",
     contributions: [
-      "Managed and revamped Forex trading product websites across multiple client projects.",
-      "Led frontend development with React, delivering responsive and high-performance UI components.",
-      "Implemented SEO best practices and optimized page speed to improve organic reach.",
+      "Managed and modernized Forex trading product websites across multiple client accounts.",
+      "Led frontend development to deliver responsive, high-performance user experiences.",
+      "Implemented technical SEO and speed optimizations to strengthen organic reach and conversion.",
     ],
     stack: ["JavaScript", "React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
   },
@@ -54,9 +54,9 @@ const Work = () => {
       className="w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-[12%] py-20 scroll-mt-20"
     >
       <SectionHeading
-        label="My Journey"
-        title="Work Experience"
-        description="3+ years of industry experience across 25+ projects — from full-time engineering roles to founding and leading a freelance software team."
+        label="Track Record"
+        title="Experience"
+        description="From engineering production software in fast-paced product teams to founding and leading a consultancy delivering end-to-end client solutions."
         className="mb-16"
       />
 
